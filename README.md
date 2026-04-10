@@ -1,0 +1,1 @@
+# strukturdata-Q1-riskapramesti-KlsA-
